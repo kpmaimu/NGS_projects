@@ -1,0 +1,6 @@
+Total SNPs: 2769
+
+SNP Types:
+TYPE
+Transition      1531
+Transversion    1238
